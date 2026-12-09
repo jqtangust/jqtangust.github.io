@@ -125,6 +125,10 @@
                                             <a href="https://www.researchgate.net/publication/419017392_Code-to-Video_Generation_Paradigms_Agents_Systems_and_Evaluation">ResearchGate</a>).
                                             To the best of our knowledge, this is the first survey on code-to-video generation.<br>
                                         • <strong>Dec 2026:</strong> One paper is accepted by AAAI2027.<br>
+                                        • <strong>Nov 2026:</strong> We released <strong>MarrBench</strong>, on whether
+                                            multimodal agents can solve classic vision tasks (<a
+                                            href="https://ocean-mind-lab.github.io/projects/marrbench/">project</a> /
+                                            <a href="https://arxiv.org/abs/2611.38006">arXiv</a>).<br>
                                         • <strong>Nov 2026:</strong> Congratulations! Our paper, "Remember-R1:
                                             Mitigating Long-Context Visual Forgetting through Reinforcement Learning"
                                             wins the <font color="red"><strong>Outstanding Paper Award</strong></font>
@@ -297,6 +301,49 @@
                     <table
                         style="width:100%;border:0px;border-spacing:0px 6px;border-collapse:separate;margin-right:auto;margin-left:auto;">
                         <tbody>
+
+                            <tr onmouseout="marrbench_stop()" onmouseover="marrbench_start()" bgcolor="#ffffd0">
+                                <td style="padding:12px;width:20%;vertical-align:middle">
+                                    <div class="one">
+                                        <div class="two" id='marrbench_image'>
+                                            <img src='images/marrbench.jpg' width=100%>
+                                        </div>
+                                        <img src='images/marrbench.jpg' width=100%>
+                                    </div>
+                                    <script type="text/javascript">
+                                        function marrbench_start() {
+                                            document.getElementById('marrbench_image').style.opacity = "1";
+                                        }
+
+                                        function marrbench_stop() {
+                                            document.getElementById('marrbench_image').style.opacity = "0";
+                                        }
+                                        marrbench_stop()
+                                    </script>
+                                </td>
+                                <td style="padding:6px 8px;width:80%;vertical-align:middle">
+                                    <a href="https://ocean-mind-lab.github.io/projects/marrbench/">
+                                        <span class="papertitle">MarrBench: Can Multimodal Agents Solve Classic Vision
+                                            Tasks?</span>
+                                    </a>
+                                    <br>
+                                    <strong>Jiaqi Tang*</strong>, Xiaogang Xu*, Youyang Zhai*, Yaoyu Yang*, Jianmin
+                                    Chen*, Botong Geng*, Yingying Yan*, Lihao Liu*, Wei Wei, Kelu Yao, Xiaobin Hu,
+                                    Aimin Pan, Jiafei Wu, Zhe Liu, Qifeng Chen†, Shuicheng Yan
+                                    <br>
+                                    <em>arXiv preprint</em>, November 2026
+                                    <br>
+                                    <a href="https://arxiv.org/abs/2611.38006">arXiv</a>
+                                    /
+                                    <a href="https://ocean-mind-lab.github.io/projects/marrbench/">project</a>
+                                    /
+                                    <a href="https://github.com/OceanMind-Lab/MarrBench">Harness</a>
+                                    /
+                                    <a href="https://huggingface.co/datasets/OceanMind-Lab/MarrBench">Benchmark</a>
+                                    /
+                                    <a href="data/Tang2026_MarrBench.bib">bibtex</a>
+                                </td>
+                            </tr>
 
                             <tr onmouseout="dgp_stop()" onmouseover="dgp_start()" bgcolor="#ffffd0">
                                 <td style="padding:12px;width:20%;vertical-align:middle">
