@@ -120,6 +120,10 @@
                                 <td style="padding:16px;width:100%;vertical-align:middle">
                                     <h2>News</h2>
                                     <p class="news-latest">
+                                        • <strong>Dec 2026:</strong> We released a survey on code2video generation
+                                            (<a href="papers/code-to-video.pdf">paper</a> /
+                                            <a href="https://www.researchgate.net/publication/419017392_Code-to-Video_Generation_Paradigms_Agents_Systems_and_Evaluation">ResearchGate</a>).
+                                            To the best of our knowledge, this is the first survey on code-to-video generation.<br>
                                         • <strong>Dec 2026:</strong> One paper is accepted by AAAI2027.<br>
                                         • <strong>Nov 2026:</strong> Congratulations! Our paper, "Remember-R1:
                                             Mitigating Long-Context Visual Forgetting through Reinforcement Learning"
@@ -976,6 +980,44 @@
                     <table
                         style="width:100%;border:0px;border-spacing:0px 6px;border-collapse:separate;margin-right:auto;margin-left:auto;">
                         <tbody>
+                            <tr onmouseout="code2video_stop()" onmouseover="code2video_start()">
+                                <td style="padding:12px;width:20%;vertical-align:middle">
+                                    <div class="one">
+                                        <div class="two" id='code2video_image'>
+                                            <img src='images/code2video.jpg' width=100%>
+                                        </div>
+                                        <img src='images/code2video.jpg' width=100%>
+                                    </div>
+                                    <script type="text/javascript">
+                                        function code2video_start() {
+                                            document.getElementById('code2video_image').style.opacity = "1";
+                                        }
+
+                                        function code2video_stop() {
+                                            document.getElementById('code2video_image').style.opacity = "0";
+                                        }
+                                        code2video_stop()
+                                    </script>
+                                </td>
+                                <td style="padding:6px 8px;width:80%;vertical-align:middle">
+                                    <a href="papers/code-to-video.pdf">
+                                        <span class="papertitle">Code-to-Video Generation: Paradigms, Agents, Systems,
+                                            and Evaluation</span>
+                                    </a>
+                                    <br>
+                                    <strong>Jiaqi Tang</strong>*, Jiahao Hu*, Zheyuan Gu, Xiaogang Xu, Shu Wang,
+                                    Ke Ma, Jingqi Zhou, Luping Liu, Jiaxi Zhao, Bowen Ping, Jiaxin Niu, Simeng Zhang,
+                                    Xiaotian Han, Xiao Zhang, Jiafei Wu, Lu Zhou, Zhe Liu, Xinyi Huang, Wei Wei,
+                                    Fu Xiao, Jianwei Yin, Ying-Cong Chen, Zhenyu Zhang†, Qifeng Chen†
+                                    <br>
+                                    <em>Technical Report</em>, 2026
+                                    <br>
+                                    <a href="papers/code-to-video.pdf">paper</a>
+                                    /
+                                    <a href="https://www.researchgate.net/publication/419017392_Code-to-Video_Generation_Paradigms_Agents_Systems_and_Evaluation">ResearchGate</a>
+                                </td>
+                            </tr>
+
                             <tr onmouseout="forecast_agents_stop()" onmouseover="forecast_agents_start()">
                                 <td style="padding:12px;width:20%;vertical-align:middle">
                                     <div class="one">
